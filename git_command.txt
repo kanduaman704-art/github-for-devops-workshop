@@ -1,0 +1,14 @@
+  git status
+  clear
+  git status
+  rm testing.py
+  git status
+  ls -l
+  git restore
+  git restore testing.py
+  rm testing.py
+  rm testing.py
+  git restore testing.py
+  ls -l
+  ls -a
+  clear
