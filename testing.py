@@ -1,1 +1,3 @@
-print("Hello, World!")
+"""This module prints a message."""
+
+print("Hello")
