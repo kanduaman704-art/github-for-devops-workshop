@@ -1,9 +1,8 @@
 def my_function():
 
-    a
-    b
+    a=10
+    b=20
     return a+b
 
-tehdk(;; )
 result=my_function()
 print(result)
