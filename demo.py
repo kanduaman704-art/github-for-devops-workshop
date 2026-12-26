@@ -1,0 +1,9 @@
+def my_function():
+
+    a=10
+    b=20
+    return a+b
+
+result=my_function()
+print(result)
+jihi)p
