@@ -1,9 +1,9 @@
 def my_function():
-    a=5
-    b=10
+
+    a
+    b
     return a+b
 
-edeewij]ro
-
+tehdk(;; )
 result=my_function()
 print(result)
